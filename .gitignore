@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+.venv/
+env/
+.env
+
+# Project Folders
+books/
+outputs/
+override_test/
+
+# Ebook formats (global)
+*.epub
+*.pdf
+*.mobi
+*.azw3
+*.pdf
+*.docx
+
+# Ignore application log files.
+app.log
+
+# Ignore your data
+file_name&title.json

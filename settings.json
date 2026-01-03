@@ -1,0 +1,7 @@
+{
+    "json_path": "file_name&title.json",
+    "source_dir": "books",
+    "output_dir": "outputs",
+    "output_list_filename": "book_list.txt",
+    "log_file": "app.log"
+}
